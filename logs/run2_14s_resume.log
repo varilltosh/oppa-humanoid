@@ -1,0 +1,8 @@
+Run folder: models/run2_14s_resume_20261129_232910
+Device: cuda (NVIDIA GeForce RTX 4060 Laptop GPU)
+Resumed from models/run2_14s_20261129_230209/checkpoints/ppo_4000000_steps.zip
+
+Stopped by you (Ctrl+C). Saving what we have...
+Saved models/run2_14s_resume_20261129_232910/final   (15,208,432 steps in 56.9 min, 3284 steps/s)
+Quick eval (5 episodes): survives 6.20 s, reward/step 0.667, falls 1/5
+  70% ━━━━━━━━━━━━━       11,208,432/16,000,… [ 0:56:55 < 0:23:53 , 3,345 it/s ]

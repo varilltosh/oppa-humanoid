@@ -1,0 +1,7 @@
+Run folder: models/run2_14s_lr1e4_20261130_002739
+Device: cuda (NVIDIA GeForce RTX 4060 Laptop GPU)
+Resumed from models/run2_14s_resume_20261129_232910/checkpoints/ppo_11999968_steps.zip
+Learning rate changed to 0.0001
+ 100% ━━━━━━━━━━━━━━━━━━━ 8,002,560/8,000,000 [ 0:42:41 < 0:00:00 , 3,567 it/s ]
+Saved models/run2_14s_lr1e4_20261130_002739/final   (20,002,528 steps in 42.7 min, 3123 steps/s)
+Quick eval (5 episodes): survives 7.30 s, reward/step 0.790, falls 0/5
