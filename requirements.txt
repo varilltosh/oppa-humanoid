@@ -1,0 +1,10 @@
+mujoco==4.0.1
+gymnasium==1.4.0
+stable_baselines3==2.9.2
+torch==2.15.0
+numpy==2.5.5
+scipy==1.18.1
+opencv-python==5.1.0.95
+mediapipe==0.10.14
+imageio-ffmpeg==0.8.2
+tensorboard==2.17.1
