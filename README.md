@@ -9,9 +9,9 @@ The entire process is organized into five main stages.
 
 ## The Big Picture: One Pipeline, Five Stages
 
-<img width="737" height="607" alt="Architecture" src="https://github.com/user-attachments/assets/db12b367-b7fd-45de-a91d-cd9aeb687547" />
-
-
+<p align="center">
+  <img width="737" height="607" alt="Architecture" src="https://github.com/user-attachments/assets/db12b367-b7fd-45de-a91d-cd9aeb687547" />
+</p>
 
 **Key idea:** Each stage saves its results to a file, which becomes the input for the next stage. This modular design allows individual stages to be repeated without running the entire pipeline again.
 
