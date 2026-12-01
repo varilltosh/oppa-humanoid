@@ -25,6 +25,10 @@ The entire process is organized into five main stages.
 
 ## Stage 1: Human Pose Detection
 
+
+https://github.com/user-attachments/assets/47888ec3-4f35-40ce-81ce-7ed248155ec7
+
+
 **File:** `video_to_pose.py`
 
 The first stage analyzes the human dance video and identifies how the body moves.
