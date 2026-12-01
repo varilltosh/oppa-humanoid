@@ -9,8 +9,7 @@ The entire process is organized into five main stages.
 
 ## The Big Picture: One Pipeline
 
-<img width="1920" height="1080" alt="Your paragraph text (1)" src="https://github.com/user-attachments/assets/efa98504-0143-4d9f-a1ee-3724d5b0f321" />
-
+<img width="1920" height="1080" alt="Your paragraph text" src="https://github.com/user-attachments/assets/54331fd8-3fb8-49aa-9c85-30d3344608f5" />
 
 ```
 
