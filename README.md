@@ -9,39 +9,7 @@ The entire process is organized into five main stages.
 
 ## The Big Picture: One Pipeline, Five Stages
 
-```text
-                  dancevideo.mp4
-                        |
-                        | (1) video_to_pose.py
-                        | Detect human body movements
-                        v
-               poses/dance_pose.npz
-               (T frames x 33 points x 3D)
-                        |
-                        | (2) motions.py
-                        | Convert human movements
-                        | into robot movements
-                        v
-               motions/dance_g1.npz
-               (qpos, qvel, fps)
-               [Reference Motion]
-                        |
-                        | (3) g1_dance_env.py
-                        | Simulation environment
-                        | and reward system
-                        |
-                        | (4) train.py
-                        | Train the robot using PPO
-                        v
-             models/<run_name>/final/
-                  model.zip
-                  vecnormalize.pkl
-                  [Trained Policy]
-                        |
-                        | (5) play.py
-                        | Run the trained robot
-                        v
-                    videos/*.mp4
+<img width="1920" height="1080" alt="pipeline1" src="https://github.com/user-attachments/assets/03e5b21b-8439-4b50-bfb6-641e9cc08446" />
 ```
 
 **Key idea:** Each stage saves its results to a file, which becomes the input for the next stage. This modular design allows individual stages to be repeated without running the entire pipeline again.
