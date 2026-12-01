@@ -7,7 +7,7 @@ The system combines human pose estimation, motion retargeting, physics simulatio
 
 The entire process is organized into five main stages.
 
-## The Big Picture: One Pipeline, Five Stages
+## The Big Picture: One Pipeline
 
 <img width="1920" height="1080" alt="pipeline1" src="https://github.com/user-attachments/assets/03e5b21b-8439-4b50-bfb6-641e9cc08446" />
 ```
