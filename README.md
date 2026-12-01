@@ -7,9 +7,9 @@ The system combines human pose estimation, motion retargeting, physics simulatio
 
 The entire process is organized into five main stages.
 
-## The Big Picture: One Pipeline
+## The Big Picture: One Pipeline, Five Stages
 
-<img width="1920" height="1080" alt="Your paragraph text (1)" src="https://github.com/user-attachments/assets/183d3215-64d9-4b78-8234-8d8271fdc72f" />
+```<img width="737" height="607" alt="Architecture" src="https://github.com/user-attachments/assets/db12b367-b7fd-45de-a91d-cd9aeb687547" />
 
 ```
 
@@ -27,7 +27,7 @@ The entire process is organized into five main stages.
 ## Stage 1: Human Pose Detection
 
 
-https://github.com/user-attachments/assets/47888ec3-4f35-40ce-81ce-7ed248155ec7
+https://github.com/user-attachments/assets/b6435b63-9bd7-475d-be83-9602fdc9baac
 
 
 **File:** `video_to_pose.py`
@@ -45,6 +45,7 @@ If a person cannot be detected in a particular frame, the system reuses the prev
 - `pose_check.mp4` – A visual check of the detected body skeleton.
 
 The system also checks basic body measurements, such as shoulder width, hip width, and height, to verify that the extracted positions are reasonable.
+
 
 
 ## Stage 2: Motion Retargeting
@@ -105,6 +106,7 @@ This file contains:
 This output is called the **reference motion**. It describes how the robot is expected to move during the dance.
 
 
+
 ## Stage 3: Simulation Environment and Reward System
 
 **File:** `g1_dance_env.py`
@@ -124,6 +126,7 @@ The reward system evaluates how well the robot performs. For example:
 - Are its movements smooth?
 
 The environment also defines conditions that terminate a training attempt, such as falling or losing too much balance.
+
 
 
 ## Stage 4: Reinforcement Learning Training
@@ -178,6 +181,7 @@ The system can also record the robot's performance for later evaluation.
 **Output:**
 - `videos/*.mp4` – Recorded videos of the robot performing the dance.
 
+https://github.com/user-attachments/assets/f0812b0f-14cf-4f82-bc89-941d340d3034
 
 
 ---
