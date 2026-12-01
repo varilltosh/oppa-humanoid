@@ -181,7 +181,10 @@ The system can also record the robot's performance for later evaluation.
 **Output:**
 - `videos/*.mp4` – Recorded videos of the robot performing the dance.
 
-https://github.com/user-attachments/assets/f0812b0f-14cf-4f82-bc89-941d340d3034
+
+
+https://github.com/user-attachments/assets/d938ed2f-5f43-4ad9-93f5-dbe6151695ad
+
 
 
 ---
