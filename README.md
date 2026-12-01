@@ -73,7 +73,6 @@ If a person cannot be detected in a particular frame, the system reuses the prev
 
 The system also checks basic body measurements, such as shoulder width, hip width, and height, to verify that the extracted positions are reasonable.
 
-**In simple terms:** This stage watches the video and identifies the positions of the human body parts.
 
 ## Stage 2: Motion Retargeting
 
@@ -132,7 +131,6 @@ This file contains:
 
 This output is called the **reference motion**. It describes how the robot is expected to move during the dance.
 
-**In simple terms:** This stage translates human movements into robot movements that match the G1's physical structure.
 
 ## Stage 3: Simulation Environment and Reward System
 
@@ -154,7 +152,6 @@ The reward system evaluates how well the robot performs. For example:
 
 The environment also defines conditions that terminate a training attempt, such as falling or losing too much balance.
 
-**In simple terms:** This stage creates the virtual practice environment and decides how the robot's performance is evaluated.
 
 ## Stage 4: Reinforcement Learning Training
 
@@ -188,7 +185,6 @@ The trained model is saved in `models/<run_name>/final/`.
 | `model.zip` | Contains the trained AI policy. |
 | `vecnormalize.pkl` | Stores observation normalization settings required to use the trained policy correctly. |
 
-**In simple terms:** The robot practises repeatedly, learns from its mistakes, and improves its ability to dance without falling.
 
 ## Stage 5: Robot Execution and Video Recording
 
@@ -209,7 +205,7 @@ The system can also record the robot's performance for later evaluation.
 **Output:**
 - `videos/*.mp4` – Recorded videos of the robot performing the dance.
 
-**In simple terms:** This is the final stage where the trained Unitree G1 performs the dance using its learned policy.
+
 
 ---
 
